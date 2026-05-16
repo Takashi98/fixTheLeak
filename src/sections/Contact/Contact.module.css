@@ -1,0 +1,214 @@
+.contact {
+  padding: var(--section-padding-lg) 0;
+  background: #f8faf7;
+  border-top: 1px solid rgba(17, 34, 11, 0.05);
+}
+
+.formContainer {
+  max-width: 840px;
+  margin: var(--space-2xl) auto 0;
+}
+
+.formCard {
+  background: #ffffff;
+  padding: 60px;
+  border-radius: 40px;
+  box-shadow: 
+    0 40px 100px rgba(17, 34, 11, 0.06),
+    0 12px 32px rgba(17, 34, 11, 0.03);
+  border: 1px solid rgba(143, 214, 66, 0.15);
+}
+
+.inputGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.inputGroup label {
+  font-size: 14px;
+  font-weight: 800;
+  color: #11220b;
+  letter-spacing: 0.01em;
+}
+
+.inputGroup input,
+.inputGroup select,
+.inputGroup textarea {
+  padding: 16px 20px;
+  border-radius: 14px;
+  border: 1px solid rgba(17, 34, 11, 0.1);
+  background: #fcfdfc;
+  font-size: 16px;
+  color: #11220b;
+  transition: all 0.3s var(--ease-out);
+}
+
+.inputGroup input:focus,
+.inputGroup select:focus,
+.inputGroup textarea:focus {
+  outline: none;
+  border-color: #8fd642;
+  background: #ffffff;
+  box-shadow: 0 0 0 5px rgba(143, 214, 66, 0.08);
+}
+
+.submitBtn {
+  width: 100%;
+  margin-top: 16px;
+  height: 64px !important;
+  background: #11220b !important;
+  color: #ffffff !important;
+  border-radius: 18px !important;
+  font-size: 18px !important;
+  font-weight: 800 !important;
+}
+
+.submitBtn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px rgba(17, 34, 11, 0.2);
+}
+
+.auditPromise {
+  margin-top: 28px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.promiseMain {
+  font-size: 14px;
+  font-weight: 700;
+  color: #11220b;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.promiseSub {
+  font-size: 12px;
+  color: rgba(17, 34, 11, 0.45);
+  font-style: italic;
+  margin: 0;
+}
+
+.errorMessage {
+  margin-top: 16px;
+  padding: 12px;
+  background: var(--color-danger-soft);
+  color: var(--color-danger);
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.hpField {
+  position: absolute;
+  left: -9999px;
+  top: -9999px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.success {
+  text-align: center;
+  padding: 40px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.successIcon {
+  width: 64px;
+  height: 64px;
+  background: rgba(143, 214, 66, 0.1);
+  color: #8fd642;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+}
+
+.successTitle {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 800;
+  color: #11220b;
+  margin: 0;
+}
+
+.successMessage {
+  font-size: 17px;
+  line-height: 1.6;
+  color: rgba(17, 34, 11, 0.7);
+  max-width: 540px;
+  margin: 0;
+}
+
+.successNote {
+  font-size: 13px;
+  font-weight: 700;
+  color: #8fd642;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+@media (max-width: 767px) {
+  .contact {
+    padding: var(--section-padding-mobile) 0;
+  }
+
+  .formCard {
+    padding: 40px 24px;
+    border-radius: 28px;
+  }
+
+  .inputGrid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .formContainer {
+    margin-top: 28px;
+  }
+
+  .submitBtn {
+    height: 60px !important;
+    font-size: 17px !important;
+  }
+
+  .auditPromise {
+    margin-top: 24px;
+    padding: 0 10px;
+  }
+
+  .promiseMain {
+    font-size: 13px;
+  }
+
+  .success {
+    padding: 20px 0;
+    gap: 16px;
+  }
+
+  .successTitle {
+    font-size: 22px;
+  }
+
+  .successMessage {
+    font-size: 15px;
+  }
+
+  .successNote {
+    font-size: 11px;
+  }
+}

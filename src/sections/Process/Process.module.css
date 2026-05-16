@@ -1,0 +1,241 @@
+.process {
+  background-color: #0A0F07;
+  color: #ffffff;
+  padding: var(--section-padding-lg) 0;
+  overflow: hidden;
+  position: relative;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 88px;
+  align-items: start;
+}
+
+/* Left Column Styling */
+.leftCol {
+  position: sticky;
+  top: 120px;
+}
+
+.eyebrow {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 800;
+  color: #8fd642;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: var(--space-md);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(32px, 3.5vw, 48px);
+  font-weight: 800;
+  color: #F7F3EC;
+  margin-bottom: 24px;
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: rgba(247, 243, 236, 0.65);
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+.methodStatement {
+  background: rgba(143, 214, 66, 0.05);
+  border-left: 2px solid #8fd642;
+  color: rgba(255, 255, 255, 0.7);
+  padding: 20px 24px;
+  border-radius: 0 20px 20px 0;
+  margin-top: 32px;
+  max-width: 480px;
+  font-size: 14.5px;
+  line-height: 1.5;
+}
+
+/* Right Column — Timeline Styling */
+.rightCol {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  position: relative;
+  max-width: 760px;
+  padding-left: 20px;
+}
+
+.connectorLine {
+  position: absolute;
+  left: 67px;
+  top: 60px;
+  bottom: 60px;
+  width: 1px;
+  background: linear-gradient(to bottom, 
+    rgba(143, 214, 66, 0) 0%, 
+    rgba(143, 214, 66, 0.2) 20%, 
+    rgba(143, 214, 66, 0.2) 80%, 
+    rgba(143, 214, 66, 0) 100%
+  );
+  z-index: 0;
+}
+
+.stepCard {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 28px;
+  padding: 36px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 32px;
+  align-items: start;
+  transition: all 0.4s var(--ease-out);
+  position: relative;
+  z-index: 1;
+  backdrop-filter: blur(8px);
+}
+
+.stepCard:hover {
+  transform: translateX(8px);
+  border-color: rgba(143, 214, 66, 0.3);
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.3);
+}
+
+.stepHeader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 56px;
+}
+
+.stepBadge {
+  background: rgba(143, 214, 66, 0.08);
+  color: #8fd642;
+  border: 1px solid rgba(143, 214, 66, 0.2);
+  border-radius: 50%;
+  font-size: 14px;
+  font-weight: 900;
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: 0.02em;
+}
+
+.cardContent {
+  padding-top: 4px;
+}
+
+.stepTitle {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 12px;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.stepDescription {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    gap: 48px;
+  }
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .leftCol {
+    position: static;
+    margin-bottom: 48px;
+  }
+  
+  .title {
+    font-size: 40px;
+  }
+  
+  .connectorLine {
+    display: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .process {
+    padding: var(--section-padding-mobile) 0;
+  }
+  
+  .container {
+    padding: 0 20px;
+  }
+
+  .leftCol {
+    text-align: left;
+    margin-bottom: 40px;
+  }
+
+  .eyebrow {
+    margin-bottom: 16px;
+  }
+
+  .title {
+    font-size: clamp(32px, 9vw, 38px);
+    margin-bottom: 12px;
+  }
+
+  .subtitle {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .methodStatement {
+    display: none;
+  }
+
+  .rightCol {
+    gap: 12px;
+    padding-left: 0;
+  }
+
+  .stepCard {
+    padding: 24px;
+    gap: 20px;
+    border-radius: 20px;
+  }
+  
+  .stepBadge {
+    width: 44px;
+    height: 44px;
+    font-size: 12px;
+  }
+
+  .stepTitle {
+    font-size: 18px;
+    margin-bottom: 4px;
+  }
+  
+  .stepDescription {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+}

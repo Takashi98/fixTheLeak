@@ -1,0 +1,118 @@
+.section {
+  padding: var(--section-padding-lg) 0;
+  background: #f7f5ef;
+  border-top: 1px solid rgba(17, 34, 11, 0.05);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.headerOverride {
+  margin-bottom: var(--space-2xl) !important;
+  max-width: 720px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.groupCard {
+  background: #ffffff;
+  border: 1px solid rgba(17, 34, 11, 0.08);
+  border-radius: 28px;
+  padding: 36px 32px;
+  transition: all 0.4s var(--ease-out);
+  box-shadow: 0 12px 40px rgba(17, 34, 11, 0.03);
+}
+
+.groupCard:hover {
+  transform: translateY(-8px);
+  border-color: rgba(143, 214, 66, 0.3);
+  box-shadow: 0 24px 60px rgba(17, 34, 11, 0.08);
+}
+
+.groupHeader {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.iconWrapper {
+  width: 44px;
+  height: 44px;
+  background: rgba(143, 214, 66, 0.08);
+  color: #11220b;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.groupTitle {
+  font-size: 18px;
+  font-weight: 800;
+  color: #11220b;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.itemsList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.techItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  color: rgba(17, 34, 11, 0.65);
+  line-height: 1.5;
+}
+
+.checkIcon {
+  color: #8fd642;
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .section {
+    padding: var(--section-padding-mobile) 0;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: var(--grid-gap-mobile);
+  }
+
+  .groupCard {
+    padding: 28px 24px;
+    border-radius: 20px;
+  }
+
+  .groupHeader {
+    margin-bottom: 24px;
+  }
+
+  .headerOverride {
+    margin-bottom: var(--header-margin-mobile) !important;
+  }
+}

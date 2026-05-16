@@ -1,0 +1,109 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--font-display);
+  font-weight: 800;
+  border: none;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: all var(--duration-normal) var(--ease-out);
+  white-space: nowrap;
+  text-decoration: none;
+  line-height: 1;
+}
+
+
+/* Sizes */
+.sm {
+  height: 36px;
+  padding: 0 16px;
+  font-size: var(--text-sm);
+}
+
+.md {
+  height: 44px;
+  padding: 0 24px;
+  font-size: var(--text-sm);
+}
+
+.lg {
+  height: 52px;
+  padding: 0 32px;
+  font-size: var(--text-base);
+}
+
+/* Primary */
+.primary {
+  background: var(--color-primary);
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(17, 34, 11, 0.15);
+}
+
+.primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 
+    0 0 0 3px var(--color-accent-glow),
+    0 8px 24px rgba(17, 34, 11, 0.2);
+}
+
+.primary:active {
+  transform: translateY(0);
+}
+
+/* Secondary */
+.secondary {
+  background: transparent;
+  color: var(--color-text);
+  border: 1.5px solid var(--color-border);
+}
+
+.secondary:hover {
+  border-color: var(--color-accent);
+  color: var(--color-primary);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px var(--color-accent-glow);
+}
+
+/* Ghost */
+.ghost {
+  background: transparent;
+  color: var(--color-text-secondary);
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.ghost:hover {
+  color: var(--color-primary);
+}
+
+/* On dark backgrounds */
+.primaryOnDark {
+  background: var(--color-accent);
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.primaryOnDark:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(143, 214, 66, 0.3);
+}
+
+.secondaryOnDark {
+  background: transparent;
+  color: var(--color-text-on-dark);
+  border: 1.5px solid rgba(255, 255, 255, 0.2);
+}
+
+.secondaryOnDark:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none !important;
+  box-shadow: none !important;
+}
